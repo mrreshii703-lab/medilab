@@ -257,4 +257,5 @@
 }
 .gallery-img{
     overflow: hidden;
+    border-color: white !important;
 }
