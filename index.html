@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./assist/css/bootstrap.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.7.0/fonts/remixicon.css" rel="stylesheet" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <link rel="stylesheet" href="./assist/css/style.css">
+    <title>Medilab</title>
+</head>
+
+<body>
+    <header class="topbar bg-primary">
+        <div class="container  ">
+            <div class="row ">
+                <div class="col-md-6 ">
+                    <div class="top-g d-flex gap-3 py-2  align-content-center">
+                        <div><i class="ri-mail-line"> contact@example.com
+                            </i></div>
+                        <div><i class="ri-smartphone-line"> +1 5589 55488 55</i></div>
+                    </div>
+                </div>
+                <div class=" icons col-md-6 d-flex justify-content-end fs-4 gap-4  mt-1 ">
+                    <i class="ri-facebook-circle-line"></i>
+                    <i class="ri-whatsapp-line"></i>
+                    <i class="ri-twitter-x-line"></i>
+                    <i class="ri-instagram-line"></i>
+                </div>
+            </div>
+        </div>
+    </header>
+
+
+    <!-- nav start -->
+    <div class="nav-bar">
+        <div id="container">
+            <nav class="navbar navbar-expand-lg py-3">
+                <div class="container">
+                    <a class="navbar-brand" href="#">Navbar</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                        data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent"
+                        aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse " id="navbarSupportedContent">
+                        <ul class="navbar-nav ms-auto gap-4 mb-2 mb-lg-0">
+                            <li class="nav-item">
+                                <a class="nav-link active" aria-current="page" href="#">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link" href="#about">About</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link " href="#services"> Services</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link " href="#department"> Department</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link " href="#doctor"> Doctors</a>
+                            </li>
+                            <li class="nav-item dropdown">
+                                <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                                    aria-expanded="false">
+                                    Dropdown
+                                </a>
+                                <ul class="dropdown-menu">
+                                    <li><a class="dropdown-item" href="#">Dropdown1</a></li>
+                                    <li><a class="dropdown-item" href="#">Dropdown2</a></li>
+                                    <li><a class="dropdown-item" href="#"> Dropdown3</a></li>
+                                    <li><a class="dropdown-item" href="#">Dropdown4</a></li>
+                                </ul>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link ">Contact</a>
+                            </li>
+                        </ul>
+                        <div>
+                            <button class="btn  ms-5 rounded-5 px-4 text-white btn-primary" type="submit">Make A
+                                Appointment</button>
+                        </div>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </div>
+
+
+
+
+    <section id="hero" class="py-5">
+        <div class="container">
+            <div class="mb-5">
+                <h1 class="text-primary-emphasis fs-7 fw-bold">WELCOME TO MEDILAB</h1>
+                <p class="fs-5 fw-bold text-secondary">We are team of talented designers making websites with
+                    Bootstrap</p>
+            </div>
+            <div class="row">
+                <div class="col-md-6 col-xl-3 mb-3 mb-md-0">
+                    <div class="blue-card bg-primary p-4 text-white rounded shadow">
+                        <h3 class="fs-2">Why Choose Medilab?</h3>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
+                            ut labore et dolore magna aliqua. Duis aute irure dolor in reprehenderit Asperiores
+                            dolores sed et. Tenetur quia eos. Autem tempore quibusdam vel necessitatibus optio ad
+                            corporis.</p>
+                        <a href="#">Learn more</a>
+                    </div>
+                </div>
+                <div class="col-md-6 col-xl-3 align-items-center col-md-3 d-flex mb-3">
+                    <div class="bg-white bg-opacity-75 p-5 py-6  text-center rounded shadow">
+                        <i class="ri-survey-line fs-1 text-primary"></i>
+                        <h3 class="text-primary-emphasis">Corporis voluptates</h3>
+                        <p class="text-secondary">Consequuntur sunt aut quasi enim aliquam quae harum pariatur
+                            laboris nisi ut aliquip</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-xl-3 align-items-center col-md-3 d-flex mb-3">
+                    <div class="bg-white bg-opacity-75 p-5 py-6 text-center rounded shadow">
+                        <i class="ri-vip-diamond-line fs-1 text-primary"></i>
+                        <h3 class="text-primary-emphasis">Ullamco laboris amit</h3>
+                        <p class="text-secondary">Consequuntur sunt aut quasi enim aliquam quae harum pariatur
+                            laboris nisi ut aliquip</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-xl-3 align-items-center col-md-3 d-flex mb-3">
+                    <div class="bg-white bg-opacity-75 p-5 py-6 text-center rounded shadow">
+                        <i class="ri-government-line fs-1 text-primary"></i>
+                        <h3 class="text-primary-emphasis">Labore consequatur</h3>
+                        <p class="text-secondary">Consequuntur sunt aut quasi enim aliquam quae harum pariatur
+                            laboris nisi ut aliquip</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- about section start -->
+
+
+
+    <section id="about" style="padding: 80px 0px;">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="imgs "> <img class="img-fluid" src="./assist/imges/about.jpg" alt=""></div>
+                </div>
+
+                <div class="col-md-6">
+                    <h2 class="fw-bold display-6">About us </h2>
+                    <p class="fs-5">Dolor iure expedita id fuga asperiores qui sunt consequatur minima. Quidem voluptas
+                        deleniti. Sit
+                        quia molestiae quia quas qui magnam itaque veritatis dolores. Corrupti totam ut eius incidunt
+                        reiciendis veritatis asperiores placeat.</p>
+                    <ul class="list-unstyled">
+                        <li class="d-flex justify-content-center ">
+                            <div>
+                                <svg xmlns="http://www.w3.org/2000/svg" height="55" width="55"
+                                    viewBox="0 0 640 640"><!--!Font Awesome Pro v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license (Commercial License) Copyright 2025 Fonticons, Inc.-->
+                                    <path fill="#1977cc"
+                                        d="M96 96C96 78.3 110.3 64 128 64L352 64C369.7 64 384 78.3 384 96C384 113.7 369.7 128 352 128L352 289.4C285.9 319.7 240 386.5 240 464C240 503.7 252 540.6 272.7 571.2C262.4 574.3 251.4 576 240 576C178.1 576 128 525.9 128 464L128 128C110.3 128 96 113.7 96 96zM192 128L192 256L288 256L288 128L192 128zM288 464C288 384.5 352.5 320 432 320C511.5 320 576 384.5 576 464C576 543.5 511.5 608 432 608C352.5 608 288 543.5 288 464zM489.4 403.1C482.3 397.9 472.2 399.5 467 406.6L414 479.5L387.2 452.7C381 446.5 370.8 446.5 364.6 452.7C358.4 458.9 358.4 469.1 364.6 475.3L404.6 515.3C407.9 518.6 412.5 520.3 417.2 519.9C421.9 519.5 426.1 517.1 428.9 513.4L492.9 425.4C498.1 418.3 496.5 408.2 489.4 403.1z" />
+                                </svg>
+                            </div>
+                            <div class="mx-4">
+                                <h4 class="fs-4 fw-bold">Ullamco laboris nisi ut aliquip consequat</h4>
+                                <p>Magni facilis facilis repellendus cum excepturi quaerat praesentium libre trade</p>
+                            </div>
+                        </li>
+                        <li class="d-flex justify-content-center">
+                            <div> <svg xmlns="http://www.w3.org/2000/svg" height="55" width="55"
+                                    viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                                    <path fill="#1977cc"
+                                        d="M256 64L256 144L384 144L384 120L456 120C469.3 120 480 109.3 480 96C480 82.7 469.3 72 456 72L384 72L384 64C384 46.3 369.7 32 352 32L288 32C270.3 32 256 46.3 256 64zM224 192C188.7 192 160 220.7 160 256L160 512C160 547.3 188.7 576 224 576L416 576C451.3 576 480 547.3 480 512L480 256C480 220.7 451.3 192 416 192L224 192zM288 312C288 303.2 295.2 296 304 296L336 296C344.8 296 352 303.2 352 312L352 352L392 352C400.8 352 408 359.2 408 368L408 400C408 408.8 400.8 416 392 416L352 416L352 456C352 464.8 344.8 472 336 472L304 472C295.2 472 288 464.8 288 456L288 416L248 416C239.2 416 232 408.8 232 400L232 368C232 359.2 239.2 352 248 352L288 352L288 312z" />
+                                </svg>
+                            </div>
+                            <div class="mx-4">
+                                <h4 class="fs-4 fw-bold">Magnam soluta odio exercitationem reprehenderi</h4>
+                                <p>Quo totam dolorum at pariatur aut distinctio dolorum laudantium illo direna pasata
+                                    redi
+                                </p>
+                            </div>
+                        </li>
+                        <li class="d-flex justify-content-center">
+                            <div> <svg xmlns="http://www.w3.org/2000/svg" height="55" width="55"
+                                    viewBox="0 0 640 640"><!--!Font Awesome Free v7.1.0 by @fontawesome - https://fontawesome.com License - https://fontawesome.com/license/free Copyright 2025 Fonticons, Inc.-->
+                                    <path fill="#1977cc"
+                                        d="M273 151.1L288 171.8L303 151.1C328 116.5 368.2 96 410.9 96C484.4 96 544 155.6 544 229.1L544 231.7C544 249.3 540.6 267.3 534.5 285.4C512.7 276.8 488.9 272 464 272C358 272 272 358 272 464C272 492.5 278.2 519.6 289.4 544C288.9 544 288.5 544 288 544C272.5 544 257.2 539.4 244.9 529.9C171.9 474.2 32 343.9 32 231.7L32 229.1C32 155.6 91.6 96 165.1 96C207.8 96 248 116.5 273 151.1zM464 320C543.5 320 608 384.5 608 464C608 543.5 543.5 608 464 608C384.5 608 320 543.5 320 464C320 384.5 384.5 320 464 320zM523.3 427.3C529.5 421.1 529.5 410.9 523.3 404.7C517.1 398.5 506.9 398.5 500.7 404.7L464 441.4L427.3 404.7C421.1 398.5 410.9 398.5 404.7 404.7C398.5 410.9 398.5 421.1 404.7 427.3L441.4 464L404.7 500.7C398.5 506.9 398.5 517.1 404.7 523.3C410.9 529.5 421.1 529.5 427.3 523.3L464 486.6L500.7 523.3C506.9 529.5 517.1 529.5 523.3 523.3C529.5 517.1 529.5 506.9 523.3 500.7L486.6 464L523.3 427.3z" />
+                                </svg>
+                            </div>
+                            <div class="mx-4">
+                                <h4 class="fs-4 fw-bold">Voluptatem et qui exercitationem</h4>
+                                <p>Et velit et eos maiores est tempora et quos dolorem autem tempora incidunt maxime
+                                    veniam</p>
+                            </div>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!--stat section start -->
+
+    <section id="stat">
+        <div class="container">
+            <div class="row">
+                <div class=" col-md-3  ">
+                    <div class=" text-center py-2 position-relative bg-white">
+                        <div class="icon bg-primary ">
+                            <i class="   ri-user-fill fs-2 text-white   "></i>
+                        </div>
+                        <h3 class="mt-5 fw-bold fs-2">85</h3>
+                        <p class="fs-4">Doctors</p>
+                    </div>
+
+                </div>
+                <div class=" col-md-3 ">
+                    <div class=" text-center py-2 position-relative bg-white">
+                        <div class="icon bg-primary ">
+                            <i class=" fs-2 text-white ri-hospital-line"></i>
+                        </div>
+                        <h3 class="mt-5 fw-bold fs-2">18</h3>
+                        <p class="fs-4">Department</p>
+                    </div>
+
+                </div>
+                <div class=" col-md-3 ">
+                    <div class=" text-center py-2 position-relative bg-white">
+                        <div class="icon bg-primary ">
+                            <i class="  ri-flask-fill fs-2 text-white   "></i>
+                        </div>
+                        <h3 class="mt-5 fw-bold fs-2">12</h3>
+                        <p class="fs-4">Research Lab</p>
+                    </div>
+
+                </div>
+                <div class=" col-md-3 ">
+                    <div class=" text-center py-2 position-relative bg-white">
+                        <div class="icon bg-primary ">
+                            <i class="   ri-award-fill fs-2 text-white   "></i>
+                        </div>
+                        <h3 class="mt-5 fw-bold fs-2">150</h3>
+                        <p class="fs-4">Awards</p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- services section  start -->
+
+    <section id="services">
+        <div class="container">
+
+            <div class="main-heading text-center pb-5">
+                <h2>Services</h2>
+                <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit
+                </p>
+            </div>
+
+            <div class="row ">
+                <div class="col-md-4  ">
+                    <div class="service-item border text-center">
+                        <div
+                            class=" ser-icon  bg-blue bg-primary d-flex text-white fs-2 justify-content-center align-items-center mx-auto rounded mb-4">
+                            <i class="fas fa-heartbeat "></i>
+                        </div>
+                        <a href="#" class="text-decoration-none ">
+                            <h3 class="fw-bold ">Nesciunt Mete</h3>
+                        </a>
+                        <p class="text-secondary  mt-3">Provident nihil minus qui consequatur non omnis
+                            maiores. Eos accusantium minus dolores
+                            iure perferendis tempore et consequatur.</p>
+                    </div>
+                </div>
+                <div class="col-md-4  ">
+                    <div class="service-item border ">
+                        <div
+                            class=" ser-icon bg-blue bg-primary d-flex text-white fs-2  justify-content-center align-items-center mx-auto rounded mb-4">
+                            <i class="fas fa-pills "></i>
+                        </div>
+                        <a href="#" class="text-decoration-none text-center ">
+                            <h3 class="fw-bold">Eosle Commodi</h3>
+                        </a>
+                        <p class="text-secondary text-center mt-3">Ut autem aut autem non a. Sint sint sit facilis nam
+                            iusto sint. Libero corrupti neque eum hic non ut nesciunt dolorem..</p>
+                    </div>
+                </div>
+                <div class="col-md-4  ">
+                    <div class="service-item border ">
+                        <div
+                            class=" ser-icon bg-blue bg-primary d-flex text-white fs-2  justify-content-center align-items-center mx-auto rounded mb-4">
+                            <i class="fas fa-hospital-user "></i>
+                        </div>
+                        <a href="#" class="text-decoration-none text-center">
+                            <h3 class="fw-bold">Ledo Markt</h3>
+                        </a>
+                        <p class="text-secondary text-center mt-3">Ut excepturi voluptatem nisi sed. Quidem fuga
+                            consequatur. Minus ea aut. Vel qui id voluptas adipisci eos earum corrupti..</p>
+                    </div>
+                </div>
+                <div class="col-md-4 gy-3 ">
+                    <div class="service-item border ">
+                        <div
+                            class=" ser-icon bg-blue bg-primary text-white fs-2 d-flex  justify-content-center align-items-center mx-auto rounded mb-4">
+                            <i class="fas fa-dna "></i>
+                        </div>
+                        <a href="#" class="text-decoration-none text-center ">
+                            <h3 class="fw-bold">Asperiores Commodit</h3>
+                        </a>
+                        <p class="text-secondary text-center mt-3">Non et temporibus minus omnis sed dolor esse
+                            consequatur. Cupiditate sed error ea fuga sit provident adipisci neque.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 gy-3 ">
+                    <div class="service-item border">
+                        <div
+                            class=" ser-icon bg-blue bg-primary text-white fs-2 d-flex  justify-content-center align-items-center mx-auto rounded mb-4">
+                            <i class="fas fa-wheelchair "></i>
+                        </div>
+                        <a href="#" class="text-decoration-none text-center ">
+                            <h3 class="fw-bold">Velit Doloremque</h3>
+                        </a>
+                        <p class="text-secondary text-center mt-3">Cumque et suscipit saepe. Est maiores autem enim
+                            facilis ut aut ipsam corporis aut. Sed animi at autem alias eius labore.</p>
+                    </div>
+                </div>
+                <div class="col-md-4 gy-3 ">
+                    <div class="service-item border">
+                        <div
+                            class=" ser-icon bg-blue bg-primary text-white fs-2 d-flex  justify-content-center align-items-center mx-auto rounded mb-4">
+                            <i class="fas fa-notes-medical "></i>
+                        </div>
+                        <a href="#" class="text-decoration-none text-center ">
+                            <h3 class="fw-bold">Dolori Architecto</h3>
+                        </a>
+                        <p class="text-secondary text-center mt-3">Hic molestias ea quibusdam eos. Fugiat enim
+                            doloremque aut neque non et debitis iure. Corrupti recusandae ducimus enim.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- section appointment start -->
+
+    <section id="appointment">
+        <div class="container ">
+            <div class="main-heading text-center pb-5">
+                <h2>Appointment</h2>
+                <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit
+                </p>
+            </div>
+            <form method="get" action="register.php">
+                <div class="row">
+                    <div class="col-md-4   ">
+                        <input type="text" class="form-control" name="Your Name" placeholder=" Your Name">
+                    </div>
+                    <div class="col-md-4  ">
+                        <input type="text" class="form-control" name="Your Email" placeholder=" Your Email">
+                    </div>
+                    <div class="col-md-4  ">
+                        <input type="text" class="form-control" name="Your Phone" placeholder=" Your Phone">
+                    </div>
+                    <div class="col-md-4">
+                        <input type="date" class="form-control mt-3" name="date" placeholder="">
+                    </div>
+                    <div class="col-md-4">
+                        <select class="form-select mt-3">
+                            <option> Select Department</option>
+                            <option> Department1</option>
+                            <option> Department2</option>
+                            <option> Department3</option>
+                        </select>
+                    </div>
+                    <div class="col-md-4">
+                        <select class="form-select mt-3 ">
+                            <option>Select Docotor</option>
+                            <option> Doctor1</option>
+                            <option> Doctor2</option>
+                            <option> Doctor3</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-12">
+                        <textarea name="Message optionnal" rows="5" placeholder="Message(optional)"
+                            class="form-control mt-3 py-2  "></textarea>
+                    </div>
+                    <div class="d-flex justify-content-center">
+                        <button class="btn  ms-5 rounded-5 px-4 text-white btn-primary mt-3" type="submit">Make A
+                            Appointment</button>
+                    </div>
+                </div>
+            </form>
+
+    </section>
+
+    <!-- department section start -->
+
+    <section id="dept" class="p-8">
+        <div class="container">
+
+            <div class="srv-p text-center" >
+                <h3 class=" srv-heading text-primary-emphasis fw-bold fs-2  mb-4">Departments</h3>
+                <p class="my-5">Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit</p>
+            </div>
+
+
+            <div class="d-md-flex align-items-start">
+                <div class="nav-btn nav flex-column nav-pills " id="v-pills-tab" role="tablist"
+                    aria-orientation="vertical" >
+                    <button class="nav-link active" id="v-pills-home-tab" data-bs-toggle="pill"
+                        data-bs-target="#v-pills-home" type="button" role="tab" aria-controls="v-pills-home"
+                        aria-selected="true">Cardiology</button>
+                    <button class="nav-link" id="v-pills-profile-tab" data-bs-toggle="pill"
+                        data-bs-target="#v-pills-profile" type="button" role="tab" aria-controls="v-pills-profile"
+                        aria-selected="false">Neurology</button>
+
+                    <button class="nav-link" id="v-pills-messages-tab" data-bs-toggle="pill"
+                        data-bs-target="#v-pills-messages" type="button" role="tab" aria-controls="v-pills-messages"
+                        aria-selected="false">Hapatology</button>
+                    <button class="nav-link" id="v-pills-settings-tab" data-bs-toggle="pill"
+                        data-bs-target="#v-pills-settings" type="button" role="tab" aria-controls="v-pills-settings"
+                        aria-selected="false">pediatrics</button>
+                </div>
+                <div class="tab-dec tab-content" id="v-pills-tabContent" >
+                    <div class="tab-pane fade show active" id="v-pills-home" role="tabpanel"
+                        aria-labelledby="v-pills-home-tab" tabindex="0">
+                        <div class="row">
+                            <div class="bodrd col-md-9 px-5">
+                                <h3>Cardiology</h3>
+                                <p>Qui laudantium consequatur laborum sit qui ad sapiente dila parde sonata raqer a
+                                    videna
+                                    mareta paulona marka</p>
+                                <p>Et nobis maiores eius. Voluptatibus ut enim blanditiis atque harum sint. Laborum eos
+                                    ipsum ipsa odit magni. Incidunt hic ut molestiae aut qui. Est repellat minima
+                                    eveniet
+                                    eius et quis magni nihil. Consequatur dolorem quaerat quos qui similique accusamus
+                                    nostrum rem vero</p>
+                            </div>
+                            <div class="col-md-3">
+                                <div>
+                                    <img src="./assist/imges/departments-1.jpg" class="img-fluid">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="v-pills-profile" role="tabpanel"
+                        aria-labelledby="v-pills-profile-tab" tabindex="0">
+                        <div class="row">
+                            <div class="bodrd col-md-9 px-5">
+                                <div>
+                                    <h3>Et blanditiis nemo veritatis excepturi</h3>
+                                    <p>Qui laudantium consequatur laborum sit qui ad sapiente dila parde sonata raqer a
+                                        videna mareta paulona marka</p>
+                                    <p>Ea ipsum voluptatem consequatur quis est. Illum error ullam omnis quia et
+                                        reiciendis sunt sunt est. Non aliquid repellendus itaque accusamus eius et velit
+                                        ipsa voluptates. Optio nesciunt eaque beatae accusamus lerode pakto madirna
+                                        desera vafle de nideran pal</p>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <img src="./assist/imges/departments-2.jpg" class="img-fluid">
+                            </div>
+                        </div>
+
+                    </div>
+
+                    <div class="tab-pane fade" id="v-pills-messages" role="tabpanel"
+                        aria-labelledby="v-pills-messages-tab" tabindex="0">
+                        <div class="row">
+                            <div class="bodrd col-md-9 px-5">
+                                <div>
+                                    <h3>Et blanditiis nemo veritatis excepturi</h3>
+                                    <p>Qui laudantium consequatur laborum sit qui ad sapiente dila parde sonata raqer a
+                                        videna mareta paulona marka</p>
+                                    <p>Ea ipsum voluptatem consequatur quis est. Illum error ullam omnis quia et
+                                        reiciendis sunt sunt est. Non aliquid repellendus itaque accusamus eius et velit
+                                        ipsa voluptates. Optio nesciunt eaque beatae accusamus lerode pakto madirna
+                                        desera vafle de nideran pal</p>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <img src="./assist/imges/departments-3.jpg" class="img-fluid">
+                            </div>
+                        </div>
+                    </div>
+                    <div class="tab-pane fade" id="v-pills-settings" role="tabpanel"
+                        aria-labelledby="v-pills-settings-tab" tabindex="0">
+                        <div class="row">
+                            <div class="bodrd col-md-9 px-5">
+                                <div>
+                                    <h3>Et blanditiis nemo veritatis excepturi</h3>
+                                    <p>Qui laudantium consequatur laborum sit qui ad sapiente dila parde sonata raqer a
+                                        videna mareta paulona marka</p>
+                                    <p>Ea ipsum voluptatem consequatur quis est. Illum error ullam omnis quia et
+                                        reiciendis sunt sunt est. Non aliquid repellendus itaque accusamus eius et velit
+                                        ipsa voluptates. Optio nesciunt eaque beatae accusamus lerode pakto madirna
+                                        desera vafle de nideran pal</p>
+                                </div>
+                            </div>
+                            <div class="col-md-3">
+                                <img src="assist/imges/departments-4.jpg" class="img-fluid">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- doctor section start -->
+
+    <section id="doctor">
+        <div class="container">
+            <div class="main-heading text-center pb-5">
+                <h2>Doctors</h2>
+                <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit
+                </p>
+            </div>
+            <div class="row gy-4">
+                <div class="col-md-6">
+                    <div class="team-member border d-flex justify-content-center py-3 px-3">
+                        <div class="img d-flex justify-content-center align-items-center">
+                            <img class="img-fluid rounded-circle" src="./assist/imges/doctors-1.jpg" alt="">
+                        </div>
+                        <div class="member-info ms-5 ">
+                            <h4>Walter White</h4>
+                            <span>Chief Medical Officer</span>
+                            <p class="pera mt-2">Explicabo voluptatem mollitia et repellat qui dolorum quasi</p>
+                            <div class="social d-flex d-inline-block fs-3 align-items-center ">
+                                <a href="#"><i class=" ri-twitter-x-line"></i></a>
+                                <a href="#"><i class="ri-facebook-circle-line"></i></a>
+                                <a href="#"><i class="ri-instagram-line"></i></a>
+                                <a href="#"><i class="ri-linkedin-box-line"></i></a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="team-member border d-flex justify-content-center py-3 px-3">
+                        <div class="img d-flex justify-content-center align-items-center">
+                            <img class="img-fluid rounded-circle" src="./assist/imges/doctors-2.jpg" alt="">
+                        </div>
+                        <div class="member-info ms-5 ">
+                            <h4>Sarah Jhonson</h4>
+                            <span>Anesthesiologist</span>
+                            <p class="pera mt-2">Aut maiores voluptates amet et quis praesentium qui senda para</p>
+                            <div class="social d-flex d-inline-block fs-3 align-items-center ">
+                                <a href="#"><i class="ri-twitter-x-line"></i></a>
+                                <a href="#"><i class="ri-facebook-circle-line"></i></a>
+                                <a href="#"><i class="ri-instagram-line"></i></a>
+                                <a href="#"><i class="ri-linkedin-box-line"></i></a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="team-member border d-flex justify-content-center py-3 px-3">
+                        <div class="img d-flex justify-content-center align-items-center">
+                            <img class="img-fluid rounded-circle" src="./assist/imges/doctors-3.jpg" alt="">
+                        </div>
+                        <div class="member-info ms-5 ">
+                            <h4>William Anderson</h4>
+                            <span>Cardiology</span>
+                            <p class="pera mt-2">Quisquam facilis cum velit laborum corrupti fuga rerum quia</p>
+                            <div class="social d-flex d-inline-block fs-3 align-items-center ">
+                                <a href="#"><i class="ri-twitter-x-line"></i></a>
+                                <a href="#"><i class="ri-facebook-circle-line"></i></a>
+                                <a href="#"><i class="ri-instagram-line"></i></a>
+                                <a href="#"><i class="ri-linkedin-box-line"></i></a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+                <div class="col-md-6">
+                    <div class="team-member border d-flex justify-content-center py-3 px-3">
+                        <div class="img d-flex justify-content-center align-items-center">
+                            <img class="img-fluid rounded-circle" src="./assist/imges/doctors-4.jpg" alt="">
+                        </div>
+                        <div class="member-info ms-5 ">
+                            <h4>Amanda Jepson</h4>
+                            <span>Neurosurgeon</span>
+                            <p class="pera mt-2">Dolorum tempora officiis odit laborum officiis et et accusamus</p>
+                            <div class="social d-flex d-inline-block fs-3 align-items-center ">
+                                <a href="#"><i class="ri-twitter-x-line"></i></a>
+                                <a href="#"><i class="ri-facebook-circle-line"></i></a>
+                                <a href="#"><i class="ri-instagram-line"></i></a>
+                                <a href="#"><i class="ri-linkedin-box-line"></i></a>
+                            </div>
+                        </div>
+
+                    </div>
+                </div>
+
+
+
+
+            </div>
+        </div>
+    </section>
+
+    <!-- frequent section start -->
+
+    <section id="feq ">
+        <div class="container">
+            <div class="main-heading text-center pb-5">
+                <h2>Frequently Asked Questions</h2>
+                <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit
+                </p>
+            </div>
+
+            <div class="accordion" id="accordionExample">
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseOne" aria-expanded="true" aria-controls="collapseOne">
+                            Non consectetur a erat nam at lectus urna duis?
+                        </button>
+                    </h2>
+                    <div id="collapseOne" class="accordion-collapse collapse show" data-bs-parent="#accordionExample">
+                        <div class="accordion-body bg-primary text-white">
+                            Feugiat pretium nibh ipsum consequat. Tempus iaculis urna id volutpat lacus laoreet non
+                            curabitur gravida. Venenatis lectus magna fringilla urna porttitor rhoncus dolor purus non.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseTwo" aria-expanded="false" aria-controls="collapseTwo">
+                            Feugiat scelerisque varius morbi enim nunc faucibus?
+                        </button>
+                    </h2>
+                    <div id="collapseTwo" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                        <div class="accordion-body bg-primary text-white">
+                            Dolor sit amet consectetur adipiscing elit pellentesque habitant morbi. Id interdum velit
+                            laoreet id donec ultrices. Fringilla phasellus faucibus scelerisque eleifend donec pretium.
+                            Est pellentesque elit ullamcorper dignissim. Mauris ultrices eros in cursus turpis massa
+                            tincidunt dui.
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            Ac odio tempor orci dapibus. Aliquam eleifend mi in nulla?
+                        </button>
+                    </h2>
+                    <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                        <div class="accordion-body bg-primary text-white">
+                            Eleifend mi in nulla posuere sollicitudin aliquam ultrices sagittis orci. Faucibus pulvinar
+                            elementum integer enim. Sem nulla pharetra diam sit amet nisl suscipit. Rutrum tellus
+                            pellentesque eu tincidunt. Lectus urna duis convallis convallis tellus. Urna molestie at
+                            elementum eu facilisis sed odio morbi quis
+                        </div>
+                    </div>
+                </div>
+                <div class="accordion-item">
+                    <h2 class="accordion-header">
+                        <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                            data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                            Ac odio tempor orci dapibus. Aliquam eleifend mi in nulla?
+                        </button>
+                    </h2>
+                    <div id="collapsefour" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                        <div class="accordion-body bg-primary text-white">
+                            Dolor sit amet consectetur adipiscing elit pellentesque habitant morbi. Id interdum velit
+                            laoreet id donec ultrices. Fringilla phasellus faucibus scelerisque eleifend donec pretium.
+                            Est pellentesque elit ullamcorper dignissim. Mauris ultrices eros in cursus turpis massa
+                            tincidunt dui.
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                Dolor sit amet consectetur adipiscing elit pellentesque?
+                            </button>
+                        </h2>
+                        <div id="collapsefive" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                            <div class="accordion-body bg-primary text-white">
+                                Dolor sit amet consectetur adipiscing elit pellentesque habitant morbi. Id interdum
+                                velit laoreet id donec ultrices. Fringilla phasellus faucibus scelerisque eleifend donec
+                                pretium. Est pellentesque elit ullamcorper dignissim. Mauris ultrices eros in cursus
+                                turpis massa tincidunt dui.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <h2 class="accordion-header">
+                            <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse"
+                                data-bs-target="#collapseThree" aria-expanded="false" aria-controls="collapseThree">
+                                Perspiciatis quod quo quos nulla quo illum ullam?
+
+
+                            </button>
+                        </h2>
+                        <div id="collapseThree" class="accordion-collapse collapse" data-bs-parent="#accordionExample">
+                            <div class="accordion-body bg-primary text-white">
+                                Enim ea facilis quaerat voluptas quidem et dolorem. Quis et consequatur non sed in
+                                suscipit sequi. Distinctio ipsam dolore et.
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col-md-6">
+                        <div>
+                            <h2>Testimonials</h2>
+                            <p>Ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in
+                                reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur
+                                sint occaecat cupidatat non proident.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-md-6">
+                        <div class="team-member border d-flex justify-content-center py-3 px-3">
+                            <div class="img d-flex justify-content-center align-items-center">
+                                <img class="img-fluid rounded-circle" src="./assist/imges/doctors-4.jpg" alt="">
+                            </div>
+                            <div class="member-info ms-5 ">
+                                <h4>Amanda Jepson</h4>
+                                <span>Neurosurgeon</span>
+                                <p class="pera mt-2">Dolorum tempora officiis odit laborum officiis et et accusamus</p>
+                                <div class="social d-flex d-inline-block fs-3 align-items-center ">
+                                    <a href="#"><i class="ri-star-s-fill"></i></a>
+                                    <a href="#"><i class="ri-star-s-fill"></i></i></a>
+                                    <a href="#"><i class="ri-star-s-fill"></i></i></a>
+                                    <a href="#"><i class="ri-star-s-fill"></i></i></a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+    </section>
+
+
+    <section id="galry">
+        <div class="container">
+            <div class="main-heading text-center pb-5">
+                <h2>Gallery</h2>
+                <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit
+                </p>
+            </div>
+        </div>
+        <div class="row">
+            <div class="col-md-3">
+                <img class="img-fluid" src="./assist/imges/gallery-1.jpg" alt="">
+            </div>
+            <div class="col-md-3">
+                <img class="img-fluid" src="./assist/imges/gallery-2.jpg" alt="">
+            </div>
+            <div class="col-md-3">
+                <img class="img-fluid" src="./assist/imges/gallery-3.jpg" alt="">
+            </div>
+            <div class="col-md-3">
+                <img class="img-fluid" src="./assist/imges/gallery-4.jpg" alt="">
+            </div>
+            <div class="col-md-3">
+                <img class="img-fluid" src="./assist/imges/gallery-5.jpg" alt="">
+            </div>
+            <div class="col-md-3">
+                <img class="img-fluid" src="./assist/imges/gallery-6.jpg" alt="">
+            </div>
+            <div class="col-md-3">
+                <img class="img-fluid" src="./assist/imges/gallery-7.jpg" alt="">
+            </div>
+            <div class="col-md-3">
+                <img class="img-fluid" src="./assist/imges/gallery-8.jpg" alt="">
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- contact section start -->
+
+    <section id="contact">
+        <div class="main-heading text-center pb-5">
+            <h2>Contact</h2>
+            <p>Necessitatibus eius consequatur ex aliquid fuga eum quidem sint consectetur velit
+            </p>
+        </div>
+        <div><iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d221408.24155692427!2d71.67547182930699!3d29.878581581713895!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x393b6cfcb093d9cb%3A0xc8bf94525d609240!2sDunyapur%20Tehsil%2C%20Pakistan!5e0!3m2!1sen!2s!4v1763958991587!5m2!1sen!2s"
+                width="100%" height="400" style="border:0;" allowfullscreen="" loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"></iframe></div>
+    </section>
+
+    <!-- contact section end -->
+
+
+    <footer class=" footer py-5  ">
+        <div class="container">
+            <div class="row mb-4">
+                <div class="col-md-4">
+                    <div>
+                        <a class="text-decoration-none" href="#">
+                            <h3 class="text-primary-emphasis fw-bold mb-4">Medilab</h3>
+                        </a>
+                        <p>
+                            A108 Adam Street <br>
+                            New York, NY 535022
+                        </p>
+                        <p class="mb-1"><span class="fw-bold">Phone:</span> +1 5589 55488 55</p>
+
+                        <p class="pt-0"><span class="fw-bold">Email:</span> info@example.com</p>
+
+                        <div class="footer-icon">
+                            <a class="text-decoration-none" href="#"> <i class="ri-twitter-x-fill"></i></a>
+                            <a class="text-decoration-none" href="#"><i class="ri-facebook-circle-fill"></i></a>
+                            <a class="text-decoration-none" href="#"> <i class="ri-instagram-fill"></i></a>
+                            <a class="text-decoration-none" href="#"> <i class="ri-linkedin-fill"></i></a>
+                        </div>
+                    </div>
+
+                </div>
+
+                <div class="col-md-2">
+                    <div>
+                        <h3>Useful Links</h3>
+                        <ul class=" footer-ul list-unstyled">
+                            <li class="pb-2"><a class="text-decoration-none text-secondary" href="#">Home</a></li>
+                            <li class="pb-2"><a class="text-decoration-none text-secondary" href="#">About Us</a></li>
+                            <li class="pb-2"><a class="text-decoration-none text-secondary" href="#">Services</a></li>
+                            <li class="pb-2"><a class="text-decoration-none text-secondary" href="#">Terms of
+                                    service</a></li>
+                            <li class="pb-2"><a class="text-decoration-none text-secondary" href="#">Privacy policy</a>
+                            </li>
+                        </ul>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-2">
+                    <div>
+                        <h3>Our Services</h3>
+                        <ul class=" footer-ul list-unstyled">
+                            <li class="pb-2"><a class="text-decoration-none text-secondary" href="#">Web Design</a></li>
+                            <li class="pb-2"><a class="text-decoration-none text-secondary" href="#">Web Development</a>
+                            </li>
+                            <li class="pb-2"><a class="text-decoration-none text-secondary" href="#">Product
+                                    Management</a></li>
+                            <li class="pb-2"><a class="text-decoration-none text-secondary" href="#">Marketing</a></li>
+                            <li class="pb-2"><a class="text-decoration-none text-secondary" href="#">Graphic Design</a>
+                            </li>
+                        </ul>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-2">
+                    <div>
+                        <h3>Hic solutasetp</h3>
+                        <ul class=" footer-ul list-unstyled">
+                            <li class="pb-2"><a class="text-decoration-none text-secondary" href="#">Molestiae accusamus
+                                    iure</a></li>
+                            <li class="pb-2"><a class="text-decoration-none text-secondary" href="#">Excepturi
+                                    dignissimos</a></li>
+                            <li class="pb-2"><a class="text-decoration-none text-secondary" href="#">Suscipit
+                                    distinctio</a></li>
+                            <li class="pb-2"><a class="text-decoration-none text-secondary" href="#">Dilecta</a></li>
+                            <li class="pb-2"><a class="text-decoration-none text-secondary" href="#">Sit quas
+                                    consectetur</a></li>
+                        </ul>
+
+                    </div>
+
+                </div>
+
+
+                <div class="col-md-2">
+                    <div>
+                        <h3>Nobis illum</h3>
+                        <ul class=" footer-ul list-unstyled">
+                            <li class="pb-2"><a class="text-decoration-none text-secondary" href="#">Ipsam</a></li>
+                            <li class="pb-2"><a class="text-decoration-none text-secondary" href="#">Laudantium
+                                    dolorum</a></li>
+                            <li class="pb-2"><a class="text-decoration-none text-secondary" href="#">Dinera</a></li>
+                            <li class="pb-2"><a class="text-decoration-none text-secondary" href="#">Trodelas</a></li>
+                            <li class="pb-2"><a class="text-decoration-none text-secondary" href="#">Flexo</a></li>
+                        </ul>
+
+                    </div>
+
+                </div>
+            </div>
+
+
+            <div class="footer-line">
+                <hr>
+            </div>
+
+            <div class="footer-right text-center">
+                © Copyright <span class="fw-bold">Medilab</span> All Rights Reserved
+                <p>Designed by <a href="#">BootstrapMade</a>Distributed by <a href="#">ThemeWagon</a></p>
+            </div>
+
+
+        </div>
+
+
+    </footer>
+
+
+
+
+
+
+
+
+
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="./assist/js/bootstrap.bundle.js"></script>
+</body>
+
+</html>
