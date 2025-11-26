@@ -121,6 +121,11 @@
     padding: 80px;
 }
 
+.socials a{
+    color: gold;
+    text-decoration: none;
+}
+
 /* department section start */
 
 .srv-p h3 {
@@ -244,4 +249,12 @@
 
 .footer {
     background-color: #f1f7fc;
+}
+/* gallery style */
+
+.gallery-img img:hover{
+ transform: scale(1.03);
+}
+.gallery-img{
+    overflow: hidden;
 }
